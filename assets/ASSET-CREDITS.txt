@@ -1,0 +1,16 @@
+GLOP ASSET PACK — CREDITS & NOTES
+
+Character / mascot: Glop
+Requested corner attribution: Main mascot for the FOSS community · made by PrinzeZ
+
+Original user-supplied artwork:
+- Primary wink reference (uploaded by the user)
+- Celebration pose (uploaded by the user)
+- Thumbs-up pose (uploaded by the user)
+
+Additional pose crops and the visual reference sheet were generated for this asset pack based on the supplied Glop references. Review each generated crop before public release; some are extracted from a composite sheet and may include imperfect edges.
+
+Background wallpapers are composed artwork for desktop use (1600 × 900).
+
+This pack does not include a 3D model, vector source, animation rig, or a legally verified copyright registration.
+Use and redistribution should follow the final licence selected by the rights holder. Do not imply FOSS organisation endorsement or ownership of the mascot unless authorised.
